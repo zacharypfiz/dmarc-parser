@@ -1,0 +1,7 @@
+# Ignore all files by default
+*
+
+# Do not ignore these files
+!parse_dmarc.py
+!README.md
+!.gitignore
